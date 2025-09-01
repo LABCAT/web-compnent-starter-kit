@@ -1,0 +1,39 @@
+.tabs {
+  --tabs-accent: var(--tabs-accent, #0e7490);
+  --tabs-text: var(--tabs-text, #111827);
+  --tabs-muted: var(--tabs-muted, #6b7280);
+  --tabs-font-family: var(--tabs-font-family, system-ui, -apple-system, Segoe UI, Roboto, sans-serif);
+  --tabs-border: var(--tabs-border, #e5e7eb);
+
+  font-family: var(--tabs-font-family);
+
+  &__list {
+    display: flex;
+    gap: 8px;
+    border-bottom: 1px solid var(--tabs-border);
+    margin-bottom: 12px;
+  }
+
+  &__tab {
+    appearance: none;
+    background: none;
+    border: none;
+    padding: 8px 12px;
+    color: var(--tabs-muted);
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+    outline-offset: 2px;
+
+    &[aria-selected='true'] {
+      color: var(--tabs-text);
+      border-bottom-color: var(--tabs-accent);
+      font-weight: 600;
+    }
+  }
+
+  &__panel {
+    padding: 8px 0;
+  }
+}
+
+

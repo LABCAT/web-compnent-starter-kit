@@ -1,0 +1,26 @@
+<div class="tabs" data-ref="root">
+  <div class="tabs__list" role="tablist" aria-label="Tabs">
+    <button class="tabs__tab" role="tab" aria-selected="true" tabindex="0" data-ref="tab" data-action="select">
+      <span data-ref="tab-label">Tab 1</span>
+    </button>
+    <button class="tabs__tab" role="tab" aria-selected="false" tabindex="-1" data-ref="tab" data-action="select">
+      <span data-ref="tab-label">Tab 2</span>
+    </button>
+    <button class="tabs__tab" role="tab" aria-selected="false" tabindex="-1" data-ref="tab" data-action="select">
+      <span data-ref="tab-label">Tab 3</span>
+    </button>
+  </div>
+  <div class="tabs__panels">
+    <div class="tabs__panel" role="tabpanel" tabindex="0" data-ref="panel">
+      <slot name="panel-1">Panel 1 content</slot>
+    </div>
+    <div class="tabs__panel" role="tabpanel" hidden tabindex="0" data-ref="panel">
+      <slot name="panel-2">Panel 2 content</slot>
+    </div>
+    <div class="tabs__panel" role="tabpanel" hidden tabindex="0" data-ref="panel">
+      <slot name="panel-3">Panel 3 content</slot>
+    </div>
+  </div>
+</div>
+
+

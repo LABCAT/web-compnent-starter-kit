@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Component Starter Kit - Tabs</title>
+    <style>
+      body { 
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; 
+        margin: 2rem; 
+        line-height: 1.6;
+        color: #333;
+      }
+      section { 
+        margin-block: 3rem; 
+        padding: 2rem;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        background: #fafafa;
+      }
+      h1 {
+        color: #2c3e50;
+        border-bottom: 3px solid #3498db;
+        padding-bottom: 0.5rem;
+      }
+      h2 {
+        color: #34495e;
+        margin-bottom: 1rem;
+      }
+      .demo-intro {
+        background: #ecf0f1;
+        padding: 1rem;
+        border-radius: 4px;
+        margin-bottom: 1.5rem;
+        border-left: 4px solid #3498db;
+      }
+      .demo-intro code {
+        background: #2c3e50;
+        color: #ecf0f1;
+        padding: 0.2rem 0.4rem;
+        border-radius: 3px;
+        font-family: 'Monaco', 'Menlo', monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Tabs Component Demo</h1>
+    <p>This demo showcases two different activation modes for the tabs component. Use arrow keys to navigate and Enter/Space to activate in manual mode.</p>
+    
+    <section>
+      <h2>Auto Activation Mode</h2>
+      <div class="demo-intro">
+        <strong>Behavior:</strong> Tabs automatically activate when navigating with arrow keys. 
+        Set with <code>activation="auto"</code> attribute.
+      </div>
+      <tabs-view activation="auto" 
+                 tab-1-label="Getting Started" 
+                 tab-2-label="Advanced Features" 
+                 tab-3-label="API Reference">
+        <div slot="panel-1">
+          <h3>Getting Started</h3>
+          <p>Welcome to our comprehensive guide! This section covers everything you need to know to get started with our platform.</p>
+          <p>Here you'll find:</p>
+          <ul>
+            <li>Installation instructions</li>
+            <li>Basic configuration</li>
+            <li>First steps tutorial</li>
+            <li>Common setup issues and solutions</li>
+          </ul>
+          <p>Take your time to go through each step carefully. If you encounter any issues, our support team is always ready to help.</p>
+        </div>
+        <div slot="panel-2">
+          <h3>Advanced Features</h3>
+          <p>Ready to dive deeper? This section explores the advanced capabilities that make our platform powerful and flexible.</p>
+          <p>Advanced topics include:</p>
+          <ul>
+            <li>Custom configurations and plugins</li>
+            <li>Performance optimization techniques</li>
+            <li>Integration with third-party services</li>
+            <li>Automation and scripting capabilities</li>
+            <li>Advanced security configurations</li>
+          </ul>
+          <p>These features are designed for power users who want to customize their experience and maximize efficiency.</p>
+        </div>
+        <div slot="panel-3">
+          <h3>API Reference</h3>
+          <p>Complete API documentation with examples and best practices for developers.</p>
+          <p>This comprehensive reference includes:</p>
+          <ul>
+            <li>All available endpoints and methods</li>
+            <li>Request/response schemas</li>
+            <li>Authentication and authorization</li>
+            <li>Rate limiting and quotas</li>
+            <li>Error handling and status codes</li>
+            <li>Code examples in multiple languages</li>
+          </ul>
+          <p>Perfect for developers building integrations or custom applications.</p>
+        </div>
+      </tabs-view>
+    </section>
+    
+    <section>
+      <h2>Manual Activation Mode</h2>
+      <div class="demo-intro">
+        <strong>Behavior:</strong> Tabs only activate when explicitly selected with Enter or Space. 
+        Set with <code>activation="manual"</code> attribute.
+      </div>
+      <tabs-view activation="manual"
+                 tab-1-label="UI Design" 
+                 tab-2-label="Workflow" 
+                 tab-3-label="Performance">
+        <div slot="panel-1">
+          <h3>User Interface Design</h3>
+          <p>Learn about the principles and best practices for creating intuitive and accessible user interfaces.</p>
+          <p>Key design concepts covered:</p>
+          <ul>
+            <li>Visual hierarchy and typography</li>
+            <li>Color theory and accessibility</li>
+            <li>Layout principles and grid systems</li>
+            <li>Interactive elements and feedback</li>
+            <li>Mobile-first responsive design</li>
+          </ul>
+          <p>Understanding these fundamentals will help you create better user experiences across all platforms.</p>
+        </div>
+        <div slot="panel-2">
+          <h3>Development Workflow</h3>
+          <p>Streamline your development process with proven workflows and tools that boost productivity.</p>
+          <p>Workflow optimization includes:</p>
+          <ul>
+            <li>Version control strategies</li>
+            <li>Code review processes</li>
+            <li>Testing methodologies</li>
+            <li>Deployment pipelines</li>
+            <li>Continuous integration practices</li>
+            <li>Team collaboration tools</li>
+          </ul>
+          <p>Implementing these practices will help your team work more efficiently and deliver higher quality code.</p>
+        </div>
+        <div slot="panel-3">
+          <h3>Performance & Optimization</h3>
+          <p>Discover techniques to improve application performance and user experience through optimization.</p>
+          <p>Performance topics include:</p>
+          <ul>
+            <li>Frontend optimization strategies</li>
+            <li>Backend performance tuning</li>
+            <li>Database query optimization</li>
+            <li>Caching strategies</li>
+            <li>CDN and asset optimization</li>
+            <li>Monitoring and analytics</li>
+          </ul>
+          <p>Performance optimization is crucial for user satisfaction and business success.</p>
+        </div>
+      </tabs-view>
+    </section>
+    
+    <script type="module" src="/src/index.ts"></script>
+  </body>
+</html>
+
+
